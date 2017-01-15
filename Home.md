@@ -8,7 +8,7 @@ The developer should keep in mind that the user may wish to perform searches for
 
 See the pages below for further information. 
 * [Demo site](https://midejesus.github.io/pacientes/)
-* Release notes 
+* [Release notes](https://github.com/midejesus/pacientes/wiki/Release-notes) 
 * Reference Materials
 
 
