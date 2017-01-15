@@ -1,6 +1,28 @@
 ##JavaSript and Angular
 
+## HTML and CSS
+- How to use Bootstrap 3 gradient for background in CSS?: https://stackoverflow.com/questions/28046721/how-to-use-bootstrap-3-gradient-for-background-in-css
+- Qual unidade utilizar – Pixel, EM ou REM: https://tableless.com.br/unidade-pixels-em-rem/
+- Bootstrap - CSS Global CSS settings: https://getbootstrap.com/css/
+- Normalize.css: https://necolas.github.io/normalize.css/
+- HTML5 ★ BOILERPLATE: https://html5boilerplate.com/
 
+##XML
+- XML DOM Tutorial: http://www.w3schools.com/xml/
+- Using XML to populate an HTML page based on user defined options: https://stackoverflow.com/questions/16562891/using-xml-to-populate-an-html-page-based-on-user-defined-options
+- The AJAX response: XML, HTML, or JSON?: http://www.quirksmode.org/blog/archives/2005/12/the_ajax_respon.html
+
+##Python and Flask
+ - Flask Documentation: http://flask.pocoo.org/docs/0.11/.latex/Flask.pdf
+ - The ElementTree XML API: https://docs.python.org/2/library/xml.etree.elementtree.html
+ - Getting Started on Heroku with Python: https://devcenter.heroku.com/articles/getting-started-with-python#introduction
+ - Jinja2 - templating for pyhton: http://jinja.pocoo.org/docs/dev/
+- The Document Object Model API: https://docs.python.org/2/library/xml.dom.html
+
+##Miscellaneous
+ - Entendendo o CGI, FastCGI e WSGI: http://klauslaube.com.br/2012/11/02/entendendo-o-cgi-fastcgi-e-wsgi.html
+ - How To Host A Website With Raspberry Pi: http://readwrite.com/2014/06/27/raspberry-pi-web-server-website-hosting/
+ - CGI - Dynamic Web Pages: http://anh.cs.luc.edu/python/hands-on/3.1/handsonHtml/dynamic.html
 
 ##Cern and Atlas Collaboration
 - About the research center: http://www.cern.ch
