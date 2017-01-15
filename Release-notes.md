@@ -1,4 +1,4 @@
-Version 2.0
+#Version 2.0
 - Languages: JavaScript, HTML, CSS.
 - Supporting Framework: Angular. 
 - Features: 
@@ -11,9 +11,9 @@ Version 2.0
   - Labels selection for managing columns in resulting table
 - Comments: 
 
-The language for the acquisition and manipulation of the data obtained from the .xml file, being python in version 1.0, was replaced by JavaScript in the current version due to the greater availability of examples and more detailed documentation available for this language and the angular framework.
+The language for the acquisition and manipulation of the data obtained from the .xml file, being python in version 1.0, was replaced by JavaScript in the current version due to the greater availability of examples and documentation for this language and the Angular framework.
 
-Version 1.0 
+#Version 1.0 
 - Languages: Python, HTML, CSS.
 - Supporting Framework: Flask. 
 - Features: 
