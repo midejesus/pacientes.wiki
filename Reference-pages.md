@@ -12,8 +12,11 @@
 - Parsing and serializing XML:https://developer.mozilla.org/en-US/docs/Web/Guide/Parsing_and_serializing_XML
 
 ##JavaSript and Angular
-- JavaScript HTML DOM: http://www.w3schools.com/js/js_htmldom.asp
-- 
+- AngularJS - https://angularjs.org/
+ - JavaScript HTML DOM: http://www.w3schools.com/js/js_htmldom.asp
+- Shaping up with Angular.js - https://www.codeschool.com/courses/shaping-up-with-angular-js
+- Learn and Understand AngularJS - https://www.udemy.com/learn-angularjs/
+- AngularJS Tutorial: http://www.w3schools.com/angular/default.asp
 
 ##Python and Flask
  - Flask Documentation: http://flask.pocoo.org/docs/0.11/.latex/Flask.pdf
@@ -31,6 +34,10 @@
  - Entendendo o CGI, FastCGI e WSGI: http://klauslaube.com.br/2012/11/02/entendendo-o-cgi-fastcgi-e-wsgi.html
  - How To Host A Website With Raspberry Pi: http://readwrite.com/2014/06/27/raspberry-pi-web-server-website-hosting/
  - CGI - Dynamic Web Pages: http://anh.cs.luc.edu/python/hands-on/3.1/handsonHtml/dynamic.html
+- Model–view–controller: https://en.wikipedia.org/wiki/Model%E2%80%93view%E2%80%93controller
+- What is programming MVC? [Detailed Explanation]: https://www.youtube.com/watch?v=1IsL6g2ixak
+- Single-page application: https://en.wikipedia.org/wiki/Single-page_application
+- What are the advantages of SPA (single page application) over a normal web application? - https://www.quora.com/What-are-the-advantages-of-SPA-single-page-application-over-a-normal-web-application
 
 ##Cern and Atlas Collaboration
 - About the research center: http://www.cern.ch
