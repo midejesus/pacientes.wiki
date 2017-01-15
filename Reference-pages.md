@@ -1,5 +1,3 @@
-##JavaSript and Angular
-
 ## HTML and CSS
 - How to use Bootstrap 3 gradient for background in CSS?: https://stackoverflow.com/questions/28046721/how-to-use-bootstrap-3-gradient-for-background-in-css
 - Qual unidade utilizar – Pixel, EM ou REM: https://tableless.com.br/unidade-pixels-em-rem/
@@ -11,13 +9,23 @@
 - XML DOM Tutorial: http://www.w3schools.com/xml/
 - Using XML to populate an HTML page based on user defined options: https://stackoverflow.com/questions/16562891/using-xml-to-populate-an-html-page-based-on-user-defined-options
 - The AJAX response: XML, HTML, or JSON?: http://www.quirksmode.org/blog/archives/2005/12/the_ajax_respon.html
+- Parsing and serializing XML:https://developer.mozilla.org/en-US/docs/Web/Guide/Parsing_and_serializing_XML
+
+##JavaSript and Angular
+- JavaScript HTML DOM: http://www.w3schools.com/js/js_htmldom.asp
+- 
 
 ##Python and Flask
  - Flask Documentation: http://flask.pocoo.org/docs/0.11/.latex/Flask.pdf
  - The ElementTree XML API: https://docs.python.org/2/library/xml.etree.elementtree.html
+- ElementTree Overview: http://effbot.org/zone/element-index.htm
  - Getting Started on Heroku with Python: https://devcenter.heroku.com/articles/getting-started-with-python#introduction
  - Jinja2 - templating for pyhton: http://jinja.pocoo.org/docs/dev/
 - The Document Object Model API: https://docs.python.org/2/library/xml.dom.html
+- What Python web framework is the easiest to set up and use? - https://www.quora.com/What-Python-web-framework-is-the-easiest-to-set-up-and-use
+ - Download PyCharm: https://www.jetbrains.com/pycharm/download/#section=windows
+- The Flask Mega-Tutorial, Part IV: Database - https://blog.miguelgrinberg.com/post/the-flask-mega-tutorial-part-iv-database
+
 
 ##Miscellaneous
  - Entendendo o CGI, FastCGI e WSGI: http://klauslaube.com.br/2012/11/02/entendendo-o-cgi-fastcgi-e-wsgi.html
