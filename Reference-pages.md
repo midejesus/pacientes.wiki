@@ -10,6 +10,9 @@
 - Using XML to populate an HTML page based on user defined options: https://stackoverflow.com/questions/16562891/using-xml-to-populate-an-html-page-based-on-user-defined-options
 - The AJAX response: XML, HTML, or JSON?: http://www.quirksmode.org/blog/archives/2005/12/the_ajax_respon.html
 - Parsing and serializing XML:https://developer.mozilla.org/en-US/docs/Web/Guide/Parsing_and_serializing_XML
+- How to handle XML services in AngularJS? - https://stackoverflow.com/questions/15490658/how-to-handle-xml-services-in-angularjs
+- Convert XML to JSON with JavaScript - https://davidwalsh.name/convert-xml-json
+- x2js - XML to JSON and vice versa for JavaScript - https://github.com/abdmob/x2js
 
 ##JavaSript and Angular
 - AngularJS - https://angularjs.org/
@@ -17,6 +20,8 @@
 - Shaping up with Angular.js - https://www.codeschool.com/courses/shaping-up-with-angular-js
 - Learn and Understand AngularJS - https://www.udemy.com/learn-angularjs/
 - AngularJS Tutorial: http://www.w3schools.com/angular/default.asp
+- JavaScript Errors - Throw and Try to Catch - http://www.w3schools.com/js/js_errors.asp
+
 
 ##Python and Flask
  - Flask Documentation: http://flask.pocoo.org/docs/0.11/.latex/Flask.pdf
@@ -31,13 +36,18 @@
 
 
 ##Miscellaneous
- - Entendendo o CGI, FastCGI e WSGI: http://klauslaube.com.br/2012/11/02/entendendo-o-cgi-fastcgi-e-wsgi.html
- - How To Host A Website With Raspberry Pi: http://readwrite.com/2014/06/27/raspberry-pi-web-server-website-hosting/
- - CGI - Dynamic Web Pages: http://anh.cs.luc.edu/python/hands-on/3.1/handsonHtml/dynamic.html
+- Entendendo o CGI, FastCGI e WSGI: http://klauslaube.com.br/2012/11/02/entendendo-o-cgi-fastcgi-e-wsgi.html
+- How To Host A Website With Raspberry Pi: http://readwrite.com/2014/06/27/raspberry-pi-web-server-website-hosting/
+- CGI - Dynamic Web Pages: http://anh.cs.luc.edu/python/hands-on/3.1/handsonHtml/dynamic.html
 - Model–view–controller: https://en.wikipedia.org/wiki/Model%E2%80%93view%E2%80%93controller
 - What is programming MVC? [Detailed Explanation]: https://www.youtube.com/watch?v=1IsL6g2ixak
 - Single-page application: https://en.wikipedia.org/wiki/Single-page_application
 - What are the advantages of SPA (single page application) over a normal web application? - https://www.quora.com/What-are-the-advantages-of-SPA-single-page-application-over-a-normal-web-application
+- Model–view–viewmodel - https://en.wikipedia.org/wiki/Model%E2%80%93view%E2%80%93viewmodel
+- ANGULARJS, MVC, MVVM, MVP OU MVW? - https://bognarjunior.wordpress.com/2015/06/07/angularjs-mvc-mvvm-mvp-ou-mvw/
+- Bootstrap snippets, themes, templates and posts - http://bootdey.com/
+- Namespaces - https://pt.wikipedia.org/wiki/Espa%C3%A7o_de_nomes
+
 
 ##Cern and Atlas Collaboration
 - About the research center: http://www.cern.ch
