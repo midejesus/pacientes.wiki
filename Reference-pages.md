@@ -16,7 +16,7 @@
 
 ##JavaSript and Angular
 - AngularJS - https://angularjs.org/
- - JavaScript HTML DOM: http://www.w3schools.com/js/js_htmldom.asp
+- JavaScript HTML DOM: http://www.w3schools.com/js/js_htmldom.asp
 - Shaping up with Angular.js - https://www.codeschool.com/courses/shaping-up-with-angular-js
 - Learn and Understand AngularJS - https://www.udemy.com/learn-angularjs/
 - AngularJS Tutorial: http://www.w3schools.com/angular/default.asp
@@ -27,14 +27,14 @@
 - Angular JS – Service x Factory: https://tableless.com.br/angular-js-service-x-factory/
 
 ##Python and Flask
- - Flask Documentation: http://flask.pocoo.org/docs/0.11/.latex/Flask.pdf
- - The ElementTree XML API: https://docs.python.org/2/library/xml.etree.elementtree.html
+- Flask Documentation: http://flask.pocoo.org/docs/0.11/.latex/Flask.pdf
+- The ElementTree XML API: https://docs.python.org/2/library/xml.etree.elementtree.html
 - ElementTree Overview: http://effbot.org/zone/element-index.htm
- - Getting Started on Heroku with Python: https://devcenter.heroku.com/articles/getting-started-with-python#introduction
- - Jinja2 - templating for pyhton: http://jinja.pocoo.org/docs/dev/
+- Getting Started on Heroku with Python: https://devcenter.heroku.com/articles/getting-started-with-python#introduction
+- Jinja2 - templating for pyhton: http://jinja.pocoo.org/docs/dev/
 - The Document Object Model API: https://docs.python.org/2/library/xml.dom.html
 - What Python web framework is the easiest to set up and use? - https://www.quora.com/What-Python-web-framework-is-the-easiest-to-set-up-and-use
- - Download PyCharm: https://www.jetbrains.com/pycharm/download/#section=windows
+- Download PyCharm: https://www.jetbrains.com/pycharm/download/#section=windows
 - The Flask Mega-Tutorial, Part IV: Database - https://blog.miguelgrinberg.com/post/the-flask-mega-tutorial-part-iv-database
 
 
