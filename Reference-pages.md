@@ -21,7 +21,10 @@
 - Learn and Understand AngularJS - https://www.udemy.com/learn-angularjs/
 - AngularJS Tutorial: http://www.w3schools.com/angular/default.asp
 - JavaScript Errors - Throw and Try to Catch - http://www.w3schools.com/js/js_errors.asp
-
+- Introducing JSON - http://www.json.org/
+- Table + AngularJS - http://ng-table.com
+- Promises in AngularJS, Explained as a Cartoon: http://andyshora.com/promises-angularjs-explained-as-cartoon.html
+- Angular JS – Service x Factory: https://tableless.com.br/angular-js-service-x-factory/
 
 ##Python and Flask
  - Flask Documentation: http://flask.pocoo.org/docs/0.11/.latex/Flask.pdf
